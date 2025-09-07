@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Array Methods</title>
+</head>
+<body>
+  <h2>Check console for results</h2>
+  <script>
+    function processArray(arr) {
+      let result = arr
+        .filter(num => num % 2 === 0)   // remove odd numbers
+        .map(num => num * 2)            // multiply by 2
+        .reduce((sum, num) => sum + num, 0); // sum
+
+      return result;
+    }
+
+    let nums = [1, 2, 3, 4, 5, 6];
+    console.log("Original Array: " + nums);
+    console.log("Final Sum: " + processArray(nums));
+  </script>
+</body>
+</html>

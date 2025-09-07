@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Object</title>
+</head>
+<body>
+  <h2>Check console for student info</h2>
+  <script>
+    let student = {
+      name: "John",
+      age: 20,
+      grade: "B"
+    };
+    student.class = "Computer Science";
+    student.grade = "A";
+    console.log("Student Information:");
+    for (let key in student) {
+      console.log(key + ": " + student[key]);
+    }
+  </script>
+</body>
+</html>

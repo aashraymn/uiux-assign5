@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Array Operations</title>
+</head>
+<body>
+  <h2>Check console for results</h2>
+  <script>
+    let numbers = [12, 5, 23, 8, 15];
+
+    let largest = Math.max(...numbers);
+    let smallest = Math.min(...numbers);
+
+    console.log("Numbers: " + numbers);
+    console.log("Largest: " + largest);
+    console.log("Smallest: " + smallest);
+
+    let ascending = [...numbers].sort((a, b) => a - b);
+    let descending = [...numbers].sort((a, b) => b - a);
+
+    console.log("Ascending: " + ascending);
+    console.log("Descending: " + descending);
+  </script>
+</body>
+</html>
